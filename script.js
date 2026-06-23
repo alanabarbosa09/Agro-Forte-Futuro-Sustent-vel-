@@ -1,19 +1,17 @@
-function verificarResposta() {
+function resposta(valor){
 
-    const resposta =
-        document.querySelector('input[name="resposta"]:checked');
+const resultado =
+document.getElementById("resultado");
 
-    const resultado =
-        document.getElementById("resultado");
+if(valor === "certo"){
+resultado.innerHTML =
+"✅ Parabéns! Você acertou!";
+resultado.style.color = "green";
+}
+else{
+resultado.innerHTML =
+"❌ Resposta incorreta!";
+resultado.style.color = "red";
+}
 
-    if (!resposta) {
-        resultado.innerHTML = "Escolha uma alternativa!";
-        return;
-    }
-
-    if (resposta.value === "certo") {
-        resultado.innerHTML = "✅ Parabéns! Resposta correta.";
-    } else {
-        resultado.innerHTML = "❌ Resposta incorreta. Tente novamente.";
-    }
 }

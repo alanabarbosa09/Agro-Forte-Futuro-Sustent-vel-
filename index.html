@@ -1,97 +1,88 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agroforte</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agroforte 2030</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <nav>
-        <a href="#agroforte">Agroforte</a>
-        <a href="#sustentabilidade">Sustentabilidade</a>
-        <a href="#tecnologia">Tecnologia</a>
-        <a href="#quiz">Quiz</a>
-    </nav>
+<header class="hero">
+    <div class="overlay">
+        <h1>🌾 Agroforte 2030</h1>
+        <p>Tecnologia, sustentabilidade e inovação para um futuro melhor.</p>
+        <a href="#conteudo" class="btn">Explorar</a>
+    </div>
 </header>
 
-<section id="agroforte">
-    <h1>🚜 O Agroforte</h1>
+<main id="conteudo">
+
+<section>
+    <h2>🚜 O Poder do Agronegócio</h2>
     <p>
-        O agronegócio é um dos pilares da economia brasileira,
-        responsável pela produção de alimentos, geração de empregos
-        e desenvolvimento do país. Entretanto, o crescimento do setor
-        deve ocorrer de forma equilibrada e responsável.
+        O agronegócio é essencial para a economia brasileira,
+        gerando empregos, alimentos e desenvolvimento.
+        Com a ajuda da tecnologia, o campo se torna mais produtivo
+        e sustentável.
     </p>
 </section>
 
-<section id="sustentabilidade">
-    <h2>🌎 Sustentabilidade no Campo</h2>
-
+<section class="cards">
     <div class="card">
-        <h3>💧 Uso consciente da água</h3>
-        <p>A irrigação inteligente reduz desperdícios e preserva recursos hídricos.</p>
+        <h3>💧 Economia de Água</h3>
+        <p>Sistemas inteligentes evitam desperdícios e aumentam a eficiência.</p>
     </div>
 
     <div class="card">
-        <h3>🌳 Preservação ambiental</h3>
-        <p>A proteção das florestas e da biodiversidade garante equilíbrio ecológico.</p>
+        <h3>🌳 Meio Ambiente</h3>
+        <p>Preservar florestas ajuda a manter o equilíbrio ecológico.</p>
     </div>
 
     <div class="card">
-        <h3>♻️ Produção responsável</h3>
-        <p>Técnicas modernas aumentam a produtividade sem prejudicar o meio ambiente.</p>
+        <h3>♻️ Produção Consciente</h3>
+        <p>Mais alimentos produzidos com menos impacto ambiental.</p>
     </div>
 </section>
 
-<section id="tecnologia">
-    <h2>🤖 Tecnologias do Futuro</h2>
+<section>
+    <h2>🤖 Inovações Tecnológicas</h2>
 
-    <div class="card">
-        <h3>🚁 Drones</h3>
-        <p>Monitoram plantações e ajudam na tomada de decisões.</p>
-    </div>
+    <div class="cards">
 
-    <div class="card">
-        <h3>📡 Sensores</h3>
-        <p>Coletam dados sobre solo, clima e umidade em tempo real.</p>
-    </div>
+        <div class="card">
+            <h3>🚁 Drones</h3>
+            <p>Monitoram plantações e identificam problemas rapidamente.</p>
+        </div>
 
-    <div class="card">
-        <h3>🧠 Inteligência Artificial</h3>
-        <p>Otimiza a produção agrícola e reduz desperdícios.</p>
-    </div>
-</section>
+        <div class="card">
+            <h3>📡 Sensores</h3>
+            <p>Coletam informações sobre solo, clima e umidade.</p>
+        </div>
 
-<section id="quiz">
-    <h2>🎯 Quiz Interativo</h2>
+        <div class="card">
+            <h3>🧠 Inteligência Artificial</h3>
+            <p>Analisa dados para melhorar a produtividade agrícola.</p>
+        </div>
 
-    <div class="card">
-        <h3>Qual prática contribui para uma agricultura sustentável?</h3>
-
-        <label>
-            <input type="radio" name="resposta" value="errado">
-            Queimar áreas de vegetação
-        </label><br><br>
-
-        <label>
-            <input type="radio" name="resposta" value="certo">
-            Uso racional da água
-        </label><br><br>
-
-        <label>
-            <input type="radio" name="resposta" value="errado">
-            Desmatamento ilegal
-        </label><br><br>
-
-        <button onclick="verificarResposta()">Verificar</button>
-
-        <p id="resultado"></p>
     </div>
 </section>
+
+<section class="quiz">
+    <h2>🎯 Desafio Agroforte</h2>
+
+    <p>Qual dessas práticas ajuda o meio ambiente?</p>
+
+    <button onclick="resposta('errado')">Queimadas</button>
+    <button onclick="resposta('certo')">Uso racional da água</button>
+    <button onclick="resposta('errado')">Desmatamento ilegal</button>
+
+    <h3 id="resultado"></h3>
+</section>
+
+</main>
 
 <script src="script.js"></script>
+
 </body>
 </html>
