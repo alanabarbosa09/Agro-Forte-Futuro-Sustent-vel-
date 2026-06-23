@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agroforte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#agroforte">Agroforte</a>
+        <a href="#sustentabilidade">Sustentabilidade</a>
+        <a href="#tecnologia">Tecnologia</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<section id="agroforte">
+    <h1>🚜 O Agroforte</h1>
+    <p>
+        O agronegócio é um dos pilares da economia brasileira,
+        responsável pela produção de alimentos, geração de empregos
+        e desenvolvimento do país. Entretanto, o crescimento do setor
+        deve ocorrer de forma equilibrada e responsável.
+    </p>
+</section>
+
+<section id="sustentabilidade">
+    <h2>🌎 Sustentabilidade no Campo</h2>
+
+    <div class="card">
+        <h3>💧 Uso consciente da água</h3>
+        <p>A irrigação inteligente reduz desperdícios e preserva recursos hídricos.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌳 Preservação ambiental</h3>
+        <p>A proteção das florestas e da biodiversidade garante equilíbrio ecológico.</p>
+    </div>
+
+    <div class="card">
+        <h3>♻️ Produção responsável</h3>
+        <p>Técnicas modernas aumentam a produtividade sem prejudicar o meio ambiente.</p>
+    </div>
+</section>
+
+<section id="tecnologia">
+    <h2>🤖 Tecnologias do Futuro</h2>
+
+    <div class="card">
+        <h3>🚁 Drones</h3>
+        <p>Monitoram plantações e ajudam na tomada de decisões.</p>
+    </div>
+
+    <div class="card">
+        <h3>📡 Sensores</h3>
+        <p>Coletam dados sobre solo, clima e umidade em tempo real.</p>
+    </div>
+
+    <div class="card">
+        <h3>🧠 Inteligência Artificial</h3>
+        <p>Otimiza a produção agrícola e reduz desperdícios.</p>
+    </div>
+</section>
+
+<section id="quiz">
+    <h2>🎯 Quiz Interativo</h2>
+
+    <div class="card">
+        <h3>Qual prática contribui para uma agricultura sustentável?</h3>
+
+        <label>
+            <input type="radio" name="resposta" value="errado">
+            Queimar áreas de vegetação
+        </label><br><br>
+
+        <label>
+            <input type="radio" name="resposta" value="certo">
+            Uso racional da água
+        </label><br><br>
+
+        <label>
+            <input type="radio" name="resposta" value="errado">
+            Desmatamento ilegal
+        </label><br><br>
+
+        <button onclick="verificarResposta()">Verificar</button>
+
+        <p id="resultado"></p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
